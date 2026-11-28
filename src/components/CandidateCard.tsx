@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 import type { Candidate } from '../types/candidate'
 import './CandidateCard.css'
 
@@ -29,7 +30,14 @@ export const CandidateCard = ({
   return (
     <article className="candidate-card">
       <div className="candidate-card-header">
-        <h3 className="candidate-card-title">{candidate.name}</h3>
+        <h3 className="candidate-card-title">
+          <Link
+            to={`/candidates/${candidate.id}`}
+            className="candidate-card-title-link"
+          >
+            {candidate.name}
+          </Link>
+        </h3>
         <p className="candidate-card-info">
           <span>📍</span>
           <span>{candidate.city}</span>
@@ -49,7 +57,9 @@ export const CandidateCard = ({
             </span>
           ))
         ) : (
-          <span className="candidate-card-no-skills">Sin habilidades registradas</span>
+          <span className="candidate-card-no-skills">
+            Sin habilidades registradas
+          </span>
         )}
       </div>
 
