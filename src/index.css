@@ -34,6 +34,13 @@
   --color-empty-bg: #ffffff;
   --color-empty-border: #e2e8f0;
 
+  /* Feedback and Alert States */
+  --color-error-bg: #fef2f2;
+  --color-error-border: #fecaca;
+  --color-error-text: #dc2626;
+  --color-loading-text: #475569;
+
+
   /* Shadows */
   --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
   --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -2px rgba(0, 0, 0, 0.04);
